@@ -1,0 +1,56 @@
+.header {
+    background: #92338b;
+
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 50px;
+}
+
+
+.card {
+   margin: 0 auto;
+   width: 500px;
+
+}
+.card-img {width: 100%;}
+.header-logo {
+    height: 100px;
+}
+
+body {
+    margin: 0;
+    background-color: lightblue;
+}
+
+img {
+    display: inline-block;
+}
+/* Підвал */
+.footer {
+    background-color: black;
+    padding: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.social {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    margin: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+}
+
+.social:hover {
+    background-color: #12338b;
+    border-radius: 5px;
+}
+
+body {
+font-family: "Carter One", system-ui;
+}
